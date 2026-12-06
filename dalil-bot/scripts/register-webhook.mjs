@@ -1,17 +1,21 @@
 import {lookup} from 'node:dns/promises';
 
 const base='https://api.telegram.org/bot';
-const host='dalil-tajwid-bot-tahsin-bot.vercel.app';
+const host='dalil-tajwid-bot.vercel.app';
 const target='https://'+host+'/api/telegram';
 
 async function register() {
- if(process.env.VERCEL_ENV && process.env.VERCEL_ENV!=='production'){
+ if(process.env.VERCEL_ENV!=='production'){
   console.log('Telegram setup skipped for non-production build');
   return;
  }
  const token=process.env.TELEGRAM_BOT_TOKEN;
  const secret=process.env.TELEGRAM_WEBHOOK_SECRET;
  if(!token || !secret) throw new Error('Required Telegram env variables are missing');
+ const identityResponse=await fetch(base+token+'/getMe',{signal:AbortSignal.timeout(10000)});
+ const identity=await identityResponse.json();
+ if(!identity.ok || identity.result?.username?.toLowerCase()!=='eztajwidbot')
+   throw new Error('Telegram identity does not match @Eztajwidbot');
  const post=async body=>{
   const response=await fetch(base+token+'/setWebhook',{
     method:'POST',
