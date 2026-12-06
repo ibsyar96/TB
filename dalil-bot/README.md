@@ -17,4 +17,10 @@ Telegram commands: /start, /bantuan, /kategori, /sumber; examples include dalil 
 Web search at / and /api/search?q=ikhfa. Health check at /api/health.
 Tests: npm test.
 
+## EZTajwid book answers (text only)
+
+Ordinary Telegram questions search the reviewed JSONL book corpus first, then retain the existing matan/Supabase search. Existing `/start`, `/bantuan`, `/kategori`, `/sumber`, and explicit `/dalil`, `/makhraj`, `/tajwid`, `/sifat` routes continue to work. The corpus currently contains 72 facts and is not a complete index of the book. Arabic is shown only where verified in the record; no absent source is inferred.
+
+The public repository and deployment contain visual IDs and page mappings but no screenshot assets. All book diagrams remain pending both user review and permission to display publicly. Telegram only sends text from this release. See `ROLLBACK-EZTAJWID.md` for the saved production recovery point.
+
 Text is a scholarly tajwid matan, NOT prophetic hadith. Source editions can have textual variants; this is an initial transcribed corpus that should undergo scholarly proofreading before being advertised as fully exhaustive or critically authenticated.

@@ -1,6 +1,7 @@
 
 import {timingSafeEqual} from 'node:crypto';
 import {findEntries,loadDalil,formatDalil} from '../lib/dalil.js';
+import {answerKnowledge,loadKnowledge} from '../lib/eztajwid.js';
 const HELP='📖 BOT DALIL TAJWID\n\nTaip nama hukum atau minta dalil:\n• dalil ikhfa\n• makhraj ض\n• sifat hams\n• mad wajib muttasil\n\nArahan: /start /bantuan /kategori /sumber\n\nJawapan hanya daripada matan yang ada rujukan kitab.';
 function verify(a,b){if(!a||!b)return false;const aa=Buffer.from(String(a)),bb=Buffer.from(String(b));return aa.length===bb.length&&timingSafeEqual(aa,bb);}
 async function send(token,chatId,text){
@@ -20,8 +21,17 @@ export default async function handler(req,res){
  const chat=msg.chat.id,txt=msg.text.trim().slice(0,120),cmd=txt.split(' ')[0].toLowerCase().split('@')[0];
  try{
   if(['/start','/bantuan','/help'].includes(cmd))await send(token,chat,HELP);
-  else if(cmd==='/sumber')await send(token,chat,'📚 Sumber: Al-Muqaddimah al-Jazariyyah (Ibn al-Jazari), Tuhfatul Atfal (al-Jamzuri). Setiap respons menyatakan kitab, bait dan pautan sumber. Ini matan ulama, bukan hadis.');
+  else if(cmd==='/sumber')await send(token,chat,'📚 Sumber: Al-Muqaddimah al-Jazariyyah (Ibn al-Jazari), Tuhfatul Atfal (al-Jamzuri), dan Panduan Tahsin Tilawah Al-Qur’an & Ilmu Tajwid (Dr. H. Ahmad Annuri). Respons ilmu kitab menyatakan bab dan halaman; petikan Arab hanya apabila disahkan. Matan ulama bukan hadis.');
   else{
+   // Existing slash commands keep their matan search. Ordinary questions use the
+   // reviewed book corpus first, then the existing matan search if no record fits.
+   if(!txt.startsWith('/')){
+    const answer=answerKnowledge(await loadKnowledge(),txt);
+    if(answer.found){
+     await send(token,chat,answer.text);
+     return res.status(200).json({ok:true,record_id:answer.record_id});
+    }
+   }
    const entries=await loadDalil();
    if(cmd==='/kategori'){
     const n={tajwid:0,makhraj:0,sifat:0};for(const e of entries){if(e.category in n)n[e.category]++;}
