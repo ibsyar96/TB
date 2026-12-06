@@ -6,7 +6,10 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const wordsToIgnore = new Set(['di','mana','kat','ke','apa','apakah','bagaimana','macam','hukum','huruf','keluar','tentang','untuk','yang','dari','daripada','dan','pada','ketika','bacaan','boleh','tak','jelaskan','terangkan','sila','tolong','saya','aku','jumpa','bertemu','dengan','bila','kalau','cara','baca','dibaca','sebut','sebutan']);
 const equivalent = new Map([
   ['nun sakinah','nun mati'],['nun sukun','nun mati'],['mim sakinah','mim mati'],['mim sukun','mim mati'],
-  ['ba','ب'],['ta','ت'],['jim','ج'],['jeem','ج'],['syin','ش'],['qaf','ق'],
+  ['ba','ب'],['ta','ت'],['tha','ث'],['jim','ج'],['jeem','ج'],['dal','د'],['dhal','ذ'],['zal','ذ'],
+  ['zai','ز'],['sin','س'],['syin','ش'],['sad','ص'],['sod','ص'],['dad','ض'],['dhad','ض'],
+  ['to','ط'],['tho','ط'],['za','ظ'],['fa','ف'],['qaf','ق'],['kaf','ك'],['lam','ل'],
+  ['wau','و'],['waw','و'],['ya','ي'],['hamzah','ء'],['ha','ه'],['ain','ع'],['kha','خ'],['ghain','غ'],
   ['pelafalan','sebutan'],['penjelasan','penerangan'],['ikhfa haqiqi','ikhfa hakiki'],
 ]);
 
@@ -45,6 +48,13 @@ export async function loadKnowledge() {
 export function findKnowledge(facts, question) {
   const q = canonical(question);
   if (!q) return null;
+  const situation=q.match(/(?:^| )(nun mati|tanwin|mim mati) (?:jumpa|bertemu) ([ء-ي]|mim|nun|ra)(?: |$)/);
+  if(situation){
+    const type=situation[1]==='mim mati'?'mim_mati':'nun_mati_tanwin';
+    const letter={mim:'م',nun:'ن',ra:'ر'}[situation[2]]||situation[2];
+    const rule=facts.find(f=>f.pola_situasi===type&&f.huruf_selepas?.includes(letter));
+    if(rule)return rule;
+  }
   const terms = q.split(' ').filter(w => !wordsToIgnore.has(w));
   if (!terms.length) return null;
   const focused = terms.join(' ');
@@ -83,7 +93,7 @@ export function answerKnowledge(corpus, question) {
     return {question,found:false,needs_clarification:true,text:'Mad yang mana satu? Beritahu jenis mad atau contoh kalimah supaya saya boleh semak kadar panjangnya.',reference:null,visual:null};
   if (/\bra\b/.test(normalized) && /\b(?:tebal|nipis)\b/.test(normalized) && !/[ء-ي]/.test(normalized))
     return {question,found:false,needs_clarification:true,text:'Boleh beri kalimah atau keadaan baris dan waqaf bagi Ra itu? Bacaan tebal atau nipis bergantung pada keadaannya.',reference:null,visual:null};
-  if (/\b(nun mati|tanwin|mim mati)\b/.test(normalized) && /\b(jumpa|bertemu|bila|kalau)\b/.test(normalizeQuery(question)) && !normalized.split(' ').some(t=>/^[ء-ي]$/.test(t)) && !/\b(?:jumpa|bertemu)\s+(?:mim|nun|ha|ain|kha|ghain|lam|ra)\b/.test(normalized))
+  if (/\b(nun mati|tanwin|mim mati)\b/.test(normalized) && /\b(jumpa|bertemu)\b/.test(normalizeQuery(question)) && !normalized.split(' ').some(t=>/^[ء-ي]$/.test(t)) && !/\b(?:jumpa|bertemu)\s+(?:mim|nun|ra)\b/.test(normalized))
     return {question,found:false,needs_clarification:true,text:'Huruf apa yang datang selepas nun mati, tanwin atau mim mati? Beritahu huruf itu supaya saya boleh tentukan hukumnya.',reference:null,visual:null};
   const fact = findKnowledge(corpus.facts, question);
   if (!fact) return {question, found:false, record_id:null, text:'Saya belum ada rekod kitab yang disemak untuk soalan ini. Cuba sebut hukum atau huruf yang lebih khusus; saya tidak akan meneka dalil atau halaman.', reference:null, visual:null};
