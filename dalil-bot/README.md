@@ -23,4 +23,6 @@ Ordinary Telegram questions search the reviewed JSONL book corpus first. Explici
 
 The public repository and deployment contain visual IDs and page mappings but no screenshot assets. All book diagrams remain pending both user review and permission to display publicly. Telegram only sends text from this release. See `ROLLBACK-EZTAJWID.md` for the saved production recovery point.
 
+If the separate Supabase matan table is temporarily unavailable, the bot uses `data/matan-fallback.json`, an exact export of the 51 reviewed rows in `supabase/seed.sql`. These matan entries retain their own titles, authors, verses and source links, and are labelled as a stored copy in Telegram. They are not attributed to Ahmad Annuri.
+
 Text is a scholarly tajwid matan, NOT prophetic hadith. Source editions can have textual variants; this is an initial transcribed corpus that should undergo scholarly proofreading before being advertised as fully exhaustive or critically authenticated.

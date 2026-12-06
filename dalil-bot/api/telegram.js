@@ -50,7 +50,7 @@ export default async function handler(req,res){
    if(cmd==='/kategori'){
     const n={tajwid:0,makhraj:0,sifat:0};for(const e of entries){if(e.category in n)n[e.category]++;}
     const book=(await loadKnowledge()).facts;
-    await send(token,chat,'📚 REKOD TERSEDIA\n\nKitab Ahmad Annuri: '+book.length+' rekod berperingkat (belum meliputi semua halaman)\nMatan tajwid: '+n.tajwid+'\nMatan makhraj: '+n.makhraj+'\nMatan sifat: '+n.sifat+'\n\nCuba: nun mati jumpa ب, makhraj ض, /dalil ikhfa.');
+    await send(token,chat,'📚 REKOD TERSEDIA\n\nKitab Ahmad Annuri: '+book.length+' rekod berperingkat (belum meliputi semua halaman)\nMatan tajwid: '+n.tajwid+'\nMatan makhraj: '+n.makhraj+'\nMatan sifat: '+n.sifat+(entries.some(e=>e.data_status==='salinan_tersimpan')?'\n\nMatan kini dibaca daripada salinan bersumber dalam projek kerana pangkalan utama tidak dapat dicapai.':'')+'\n\nCuba: nun mati jumpa ب, makhraj ض, /dalil ikhfa.');
    }else{
     const search=txt.replace(/^\/dalil(?:@\w+)?\s*/i,'').replace(/^\/(makhraj|tajwid|sifat)(?:@\w+)?\s*/i,'$1 ');
     const found=findEntries(entries,search,3);

@@ -1,0 +1,958 @@
+[
+  {
+    "slug": "makhraj-17",
+    "category": "makhraj",
+    "topic": "Bilangan 17 makhraj",
+    "aliases": [
+      "17 makhraj",
+      "jumlah makhraj",
+      "مخارج الحروف"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "9",
+    "arabic_text": "مَخَارِجُ الْحُرُوفِ سَبْعَةَ عَشَرْ\nعَلَى الَّذِي يَخْتَارُهُ مَنِ اخْتَبَرْ",
+    "meaning_ms": "Makhraj huruf berjumlah tujuh belas menurut pendapat pilihan ulama yang menelitinya.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "makhraj-dhad",
+    "category": "makhraj",
+    "topic": "Makhraj dhad (ض)",
+    "aliases": [
+      "ض",
+      "dhad",
+      "dad",
+      "tepi lidah",
+      "حافة اللسان"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "13–14",
+    "arabic_text": "وَالضَّادُ: مِنْ حَافَتِهِ إِذْ وَلِيَا\nلَاضْرَاسَ مِنْ أَيْسَرَ أَوْ يُمْنَاهَا",
+    "meaning_ms": "Dhad keluar daripada sisi lidah yang bersentuhan dengan gigi geraham, sama ada sisi kiri atau kanan.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "makhraj-fa",
+    "category": "makhraj",
+    "topic": "Makhraj fa (ف)",
+    "aliases": [
+      "ف",
+      "fa",
+      "bibir",
+      "gigi atas"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "18 (petikan)",
+    "arabic_text": "وَمِنْ بَطْنِ الشَّفَهْ\nفَالْفَا مَعَ أَطْرَافِ الثَّنَايَا الْمُشْرِفَهْ",
+    "meaning_ms": "Fa keluar daripada bahagian dalam bibir bawah bersama hujung gigi kacip atas.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "makhraj-ghain-kha",
+    "category": "makhraj",
+    "topic": "Al-Halq: bahagian terdekat mulut",
+    "aliases": [
+      "غ",
+      "خ",
+      "ghain",
+      "kha",
+      "tekak bawah"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "12 (bahagian pertama)",
+    "arabic_text": "أَدْنَاهُ غَيْنٌ خَاؤُهَا",
+    "meaning_ms": "Daripada bahagian tekak yang paling dekat dengan mulut keluar ghain (غ) dan kha (خ).",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "makhraj-halq",
+    "category": "makhraj",
+    "topic": "Al-Halq: pangkal dan tengah tekak",
+    "aliases": [
+      "halq",
+      "tekak",
+      "ء",
+      "ه",
+      "ع",
+      "ح",
+      "الحلق"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "11",
+    "arabic_text": "ثُمَّ لِأَقْصَى الْحَلْقِ هَمْزٌ هَاءُ\nثُمَّ لِوَسْطِهِ فَعَيْنٌ حَاءُ",
+    "meaning_ms": "Daripada pangkal tekak keluar hamzah dan ha (ه); daripada tengah tekak keluar ‘ain dan ha (ح).",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "makhraj-jauf",
+    "category": "makhraj",
+    "topic": "Al-Jauf (rongga)",
+    "aliases": [
+      "jauf",
+      "rongga",
+      "huruf mad",
+      "الجوف"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "10",
+    "arabic_text": "فَأَلِفُ الْجَوْفِ وَأُخْتَاهَا وَهِي\nحُرُوفُ مَدٍّ لِلْهَوَاءِ تَنْتَهِي",
+    "meaning_ms": "Alif mad dan dua huruf mad yang sejenis dengannya keluar melalui rongga (al-jauf); suaranya berakhir bersama aliran udara.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "makhraj-jim-syin-ya",
+    "category": "makhraj",
+    "topic": "Tengah lidah: jim, syin dan ya",
+    "aliases": [
+      "ج",
+      "ش",
+      "ي",
+      "jim",
+      "syin",
+      "ya bukan mad"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "13 (petikan)",
+    "arabic_text": "وَالْوَسْطُ: فَجِيمُ الشِّينُ يَا",
+    "meaning_ms": "Jim, syin dan ya bukan mad keluar daripada bahagian tengah lidah.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "makhraj-khaisyum",
+    "category": "makhraj",
+    "topic": "Al-Khaisyum (rongga hidung)",
+    "aliases": [
+      "khaisyum",
+      "ghunnah",
+      "dengung",
+      "hidung",
+      "الخيشوم"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "19 (bahagian kedua)",
+    "arabic_text": "وَغُنَّةٌ: مَخْرَجُهَا الْخَيْشُومُ",
+    "meaning_ms": "Dengung (ghunnah) keluar melalui rongga hidung (al-khaisyum).",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "makhraj-nun-ra",
+    "category": "makhraj",
+    "topic": "Makhraj nun dan ra",
+    "aliases": [
+      "ن",
+      "ر",
+      "nun",
+      "ra",
+      "hujung lidah"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "15",
+    "arabic_text": "وَالنُّونُ: مِنْ طَرَفِهِ تَحْتُ اجْعَلُوا\nوَالرَّا: يُدَانِيهِ لِظَهْرٍ أَدْخَلُ",
+    "meaning_ms": "Nun keluar daripada hujung lidah di bawah makhraj lam; ra berdekatan dengannya, sedikit ke arah belakang lidah.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "makhraj-qaf-kaf",
+    "category": "makhraj",
+    "topic": "Makhraj qaf dan kaf",
+    "aliases": [
+      "ق",
+      "ك",
+      "qaf",
+      "kaf",
+      "pangkal lidah"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "12–13 (petikan)",
+    "arabic_text": "وَالْقَافُ أَقْصَى اللِّسَانِ فَوْقُ، ثُمَّ الْكَافُ أَسْفَلُ",
+    "meaning_ms": "Qaf keluar daripada bahagian paling belakang lidah yang lebih atas; kaf pula pada kawasan belakang lidah yang sedikit lebih rendah.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "makhraj-syafatain",
+    "category": "makhraj",
+    "topic": "Dua bibir",
+    "aliases": [
+      "syafatain",
+      "الشفتين",
+      "و",
+      "ب",
+      "م",
+      "wau",
+      "ba",
+      "mim"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "19 (bahagian pertama)",
+    "arabic_text": "لِلشَّفَتَيْنِ: الْوَاوُ بَاءٌ مِيمُ",
+    "meaning_ms": "Wau bukan mad, ba dan mim keluar melalui dua bibir.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "sifat-berlawanan",
+    "category": "sifat",
+    "topic": "Sifat yang berlawanan",
+    "aliases": [
+      "sifat berlawanan",
+      "hams jahar",
+      "رِخو",
+      "jahar",
+      "رخاوة"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "20",
+    "arabic_text": "صِفَاتُهَا: جَهْرٌ، وَرِخْوٌ، مُسْتَفِلْ\nمُنْفَتِحٌ، مُصْمَتَةٌ، وَالضِّدَّ: قُلْ",
+    "meaning_ms": "Antara sifat huruf ialah jahr, rikhawah, istifal, infitah dan ismat; sebutkan juga sifat-sifat lawannya.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "sifat-hams-syiddah",
+    "category": "sifat",
+    "topic": "Hams dan syiddah",
+    "aliases": [
+      "hams",
+      "همس",
+      "hamsah",
+      "فحثه شخص سكت",
+      "syiddah",
+      "شدة",
+      "أجد قط بكت"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "21",
+    "arabic_text": "مَهْمُوسُهَا: «فَحَثَّهُ شَخْصٌ سَكَتْ»\nشَدِيدُهَا: لَفْظُ «أَجِدْ قَطٍ بَكَتْ»",
+    "meaning_ms": "Huruf hams terkumpul dalam ungkapan 'فحثه شخص سكت'; huruf syiddah terkumpul dalam 'أجد قط بكت'.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "sifat-inhiraf-takrir",
+    "category": "sifat",
+    "topic": "Inhiraf, takrir, tafasyi dan istitalah",
+    "aliases": [
+      "inhiraf",
+      "انحراف",
+      "takrir",
+      "تكرير",
+      "tafasyi",
+      "تفشي",
+      "istitalah",
+      "استطالة"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "26",
+    "arabic_text": "فِي اللَّامِ وَالرَّا، وَبِتَكْرِيرٍ جُعِلْ\nوَلِلتَّفَشِّي: الشِّينُ، ضَاداً: اسْتَطِلْ",
+    "meaning_ms": "Inhiraf berlaku pada lam dan ra; ra juga mempunyai takrir. Syin mempunyai tafasyi dan dhad mempunyai istitalah.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "sifat-itbaq-izlaq",
+    "category": "sifat",
+    "topic": "Itbaq dan izlaq",
+    "aliases": [
+      "itbaq",
+      "إطباق",
+      "izlaq",
+      "إذلاق",
+      "ص ض ط ظ",
+      "فر من لب"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "23",
+    "arabic_text": "وَصَادُ ضَادٌ طَاءُ ظَاءٌ: مُطْبَقَهْ\nوَ«فَرَّ مِنْ لُبِّ»: الْحُرُوفُ الْمُذْلَقَهْ",
+    "meaning_ms": "Huruf itbaq ialah ص، ض، ط، ظ. Huruf izlaq terkumpul dalam ungkapan 'فر من لب'.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "sifat-lin",
+    "category": "sifat",
+    "topic": "Sifat lin",
+    "aliases": [
+      "lin",
+      "لين",
+      "wau lin",
+      "ya lin",
+      "huruf lembut"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "25",
+    "arabic_text": "وَاوٌ وَيَاءٌ سُكِّنَا وَانْفَتَحَا\nقَبْلَهُمَا، وَالِانْحِرَافُ صُحِّحَا",
+    "meaning_ms": "Huruf lin ialah wau dan ya yang sukun serta didahului fathah; bait ini juga menghubungkan perbahasan kepada sifat inhiraf.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "sifat-safir-qalqalah",
+    "category": "sifat",
+    "topic": "Safir dan qalqalah",
+    "aliases": [
+      "safir",
+      "صفير",
+      "qalqalah",
+      "قلقلة",
+      "قطب جد",
+      "lantunan"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "24",
+    "arabic_text": "صَفِيرُهَا: صَادٌ وَزَايٌ سِينُ\nقَلْقَلَةٌ: «قُطْبُ جَدٍ»، وَاللِّينُ",
+    "meaning_ms": "Huruf safir ialah ص، ز، س; huruf qalqalah ialah ق، ط، ب، ج، د. Bait ini kemudian menyambung perbincangan sifat lin.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "sifat-tawassut-istila",
+    "category": "sifat",
+    "topic": "Tawassut dan isti‘la’",
+    "aliases": [
+      "tawassut",
+      "wasat",
+      "لن عمر",
+      "isti'la",
+      "استعلاء",
+      "خص ضغط قظ",
+      "tebal"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "22",
+    "arabic_text": "وَبَيْنَ رِخْوٍ وَالشَّدِيدِ: «لِنْ عُمَرْ»\nوَسَبْعُ عُلْوٍ: «خُصَّ ضَغْطٍ قِظْ» حَصَرْ",
+    "meaning_ms": "Huruf tawassut (pertengahan antara rikhawah dengan syiddah) ialah 'لن عمر'; tujuh huruf isti‘la’ terkumpul dalam 'خص ضغط قظ'.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-dhad-zha",
+    "category": "tajwid",
+    "topic": "Membezakan dhad dan zha",
+    "aliases": [
+      "ض",
+      "ظ",
+      "dhad dan zha",
+      "dad za",
+      "istitalah"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "52 (petikan)",
+    "arabic_text": "وَالضَّادَ بِاسْتِطَالَةٍ وَمَخْرَجِ\nمَيِّزْ مِنَ الظَّاءِ",
+    "meaning_ms": "Bezakan dhad (ض) daripada zha (ظ) melalui sifat istitalah dan makhrajnya.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-ghunnah-tuhfah",
+    "category": "tajwid",
+    "topic": "Ghunnah mim dan nun musyaddadah",
+    "aliases": [
+      "dengung mim nun",
+      "mim nun sabdu",
+      "غنة"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "17",
+    "arabic_text": "وَغُنَّ مِيمًا ثُمَّ نُونًا شُدِّدَا\nوَسَمِّ كُلًّا حَرْفَ غُنَّةٍ بَدَا",
+    "meaning_ms": "Dengungkan mim dan nun yang bersabdu; kedua-duanya dinamakan huruf ghunnah.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-hak-huruf",
+    "category": "tajwid",
+    "topic": "Definisi tajwid: hak dan mustahak huruf",
+    "aliases": [
+      "takrif tajwid",
+      "definisi tajwid",
+      "hak huruf",
+      "mustahak huruf",
+      "حقها",
+      "التجويد"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "30",
+    "arabic_text": "وَهُوَ: «إِعْطَاءُ الْحُرُوفِ حَقَّهَا\nمِنْ صِفَةٍ لَهَا وَمُسْتَحَقَّهَا»",
+    "meaning_ms": "Tajwid ialah memberikan setiap huruf haknya berupa sifat-sifat yang tetap, serta sifat yang menjadi tuntutannya ketika bacaan.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-idgham",
+    "category": "tajwid",
+    "topic": "Idgham nun sukun dan tanwin",
+    "aliases": [
+      "idgham",
+      "idgham bighunnah",
+      "يرملون",
+      "ينمو"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "9–10",
+    "arabic_text": "وَالثَّانِي إِدْغَامٌ بِسِتَّةٍ أَتَتْ\nفِي يَرْمَلُونَ عِنْدَهُمْ قَدْ ثَبَتَتْ\nلَكِنَّهَا قِسْمَانِ قِسْمٌ يُدْغَمَا\nفِيهِ بِغُنَّةٍ بِيَنْمُو عُلِمَا",
+    "meaning_ms": "Idgham mempunyai enam huruf terkumpul dalam 'يرملون'; empat daripadanya (ي، ن، م، و) termasuk idgham dengan dengung.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-idgham-bila",
+    "category": "tajwid",
+    "topic": "Idgham bila ghunnah",
+    "aliases": [
+      "idgham bila ghunnah",
+      "idgham tanpa dengung",
+      "lam ra",
+      "ل ر"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "12",
+    "arabic_text": "وَالثَّانِي إِدْغَامٌ بِغَيْرِ غُنَّهْ\nفِي اللَّامِ وَالرَّا ثُمَّ كَرِّرَنَّهْ",
+    "meaning_ms": "Idgham tanpa dengung berlaku apabila nun sukun atau tanwin bertemu lam atau ra.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-idgham-mithlain",
+    "category": "tajwid",
+    "topic": "Idgham mithlain syafawi",
+    "aliases": [
+      "idgham mimi",
+      "idgham mithlain",
+      "mim mati mim",
+      "م م"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "21",
+    "arabic_text": "وَالثَّانِي إِدْغَامٌ بِمِثْلِهَا أَتَى\nوَسَمِّ إِدْغَامًا صَغِيرًا يَا فَتَى",
+    "meaning_ms": "Idgham mim sukun berlaku apabila bertemu mim seumpamanya, dan dinamakan idgham kecil (saghir).",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-ikhfa-haqiqi",
+    "category": "tajwid",
+    "topic": "Ikhfa haqiqi dan 15 hurufnya",
+    "aliases": [
+      "ikhfa",
+      "ikhfa haqiqi",
+      "اخفاء",
+      "15 huruf ikhfa",
+      "صف ذا ثنا"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "14–16",
+    "arabic_text": "وَالرَّابِعُ الْإِخْفَاءُ عِنْدَ الْفَاضِلِ\nمِنَ الْحُرُوفِ وَاجِبٌ لِلْفَاضِلِ\nفِي خَمْسَةٍ مِنْ بَعْدِ عَشْرٍ رَمْزُهَا\nفِي كِلْمِ هَذَا الْبَيْتِ قَدْ ضَمَّنْتُهَا\nصِفْ ذَا ثَنَا كَمْ جَادَ شَخْصٌ قَدْ سَمَا\nدُمْ طَيِّبًا زِدْ فِي تُقًى ضَعْ ظَالِمَا",
+    "meaning_ms": "Ikhfa berlaku dengan lima belas huruf yang diwakili huruf pertama setiap perkataan pada bait terakhir.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-ikhfa-syafawi",
+    "category": "tajwid",
+    "topic": "Ikhfa syafawi",
+    "aliases": [
+      "ikhfa syafawi",
+      "mim mati bertemu ba",
+      "اخفاء شفوي",
+      "م ب"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "63",
+    "arabic_text": "الْمِيمَ إِنْ تَسْكُنْ بِغُنَّةٍ لَدَى\nبَاءٍ عَلَى الْمُخْتَارِ مِنْ أَهْلِ الْأَدَا",
+    "meaning_ms": "Mim sukun di hadapan ba dibaca secara ikhfa dengan ghunnah menurut pendapat pilihan ahli qiraat.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-iqlab",
+    "category": "tajwid",
+    "topic": "Iqlab",
+    "aliases": [
+      "iqlab",
+      "ikhfa iqlab",
+      "nun mati ba",
+      "إقلاب",
+      "ن ب"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "13",
+    "arabic_text": "وَالثَّالِثُ الْإِقْلَابُ عِنْدَ الْبَاءِ\nمِيمًا بِغُنَّةٍ مَعَ الْإِخْفَاءِ",
+    "meaning_ms": "Iqlab berlaku apabila nun sukun atau tanwin bertemu ba: bunyinya ditukar kepada mim secara samar dengan dengung.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-izhar-halqi",
+    "category": "tajwid",
+    "topic": "Izhar halqi",
+    "aliases": [
+      "izhar halqi",
+      "izhar halki",
+      "اظهار حلقي",
+      "ء ه ع ح غ خ"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "7–8",
+    "arabic_text": "فَالْأَوَّلُ الْإِظْهَارُ قَبْلَ أَحْرُفِ\nلِلْحَلْقِ سِتٌّ رُتِّبَتْ فَلْتَعْرِفِ\nهَمْزٌ فَهَاءٌ ثُمَّ عَيْنٌ حَاءُ\nمُهْمَلَتَانِ ثُمَّ غَيْنٌ خَاءُ",
+    "meaning_ms": "Hukum pertama ialah izhar apabila nun sukun atau tanwin bertemu enam huruf halqi: ء، ه، ع، ح، غ، خ.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-izhar-mutlaq",
+    "category": "tajwid",
+    "topic": "Izhar mutlaq dalam satu kalimah",
+    "aliases": [
+      "izhar mutlaq",
+      "dunia",
+      "صنوان",
+      "دنيا",
+      "satu kalimah"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "11",
+    "arabic_text": "إِلَّا إِذَا كَانَا بِكِلْمَةٍ فَلَا\nتُدْغِمْ كَدُنْيَا ثُمَّ صِنْوَانٍ تَلَا",
+    "meaning_ms": "Apabila nun sukun dan huruf idgham tertentu berada dalam satu perkataan, nun tidak diidghamkan, seperti 'دنيا' dan 'صنوان'.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-izhar-syafawi",
+    "category": "tajwid",
+    "topic": "Izhar syafawi",
+    "aliases": [
+      "izhar syafawi",
+      "mim mati",
+      "اظهار شفوي",
+      "م ف",
+      "م و"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "64",
+    "arabic_text": "وَأَظْهِرَنْهَا عِنْدَ: بَاقِي الْأَحْرُفِ\nوَاحْذَرْ لَدَى وَاوٍ وَفَا: أَنْ تَخْتَفِي",
+    "meaning_ms": "Zahirkan mim sukun di hadapan huruf lain, dan berhati-hati agar tidak menyembunyikannya ketika bertemu wau atau fa.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-lam-allah",
+    "category": "tajwid",
+    "topic": "Tebal lam pada lafaz Allah",
+    "aliases": [
+      "lam jalalah",
+      "lafzul jalalah",
+      "الله",
+      "تفخيم اللام"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "44",
+    "arabic_text": "وَفَخِّمِ اللَّامَ مِنِ اسْمِ «اللَّهِ»\nعَنْ فَتْحٍ أَوْ ضَمٍّ كَـ «عَبْدُ اللَّهِ»",
+    "meaning_ms": "Tebalkan lam pada lafaz Allah apabila didahului fathah atau dammah.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-lam-qamari",
+    "category": "tajwid",
+    "topic": "Lam qamariyyah",
+    "aliases": [
+      "lam qamariyyah",
+      "al qamariah",
+      "ال القمرية",
+      "ابغ حجك وخف عقيمه"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "24–25",
+    "arabic_text": "لِلَامِ أَلْ حَالَانِ قَبْلَ الْأَحْرُفِ\nأُولَاهُمَا إِظْهَارُهَا فَلْتَعْرِفِ\nقَبْلَ أَرْبَعٍ مَعْ عَشْرَةٍ خُذْ عِلْمَهُ\nمِنِ ابْغِ حَجَّكَ وَخَفْ عَقِيمَهُ",
+    "meaning_ms": "Lam pada alif-lam dibaca jelas di hadapan empat belas huruf qamariyyah yang dirangkum dalam 'ابغ حجك وخف عقيمه'.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-lam-syamsi",
+    "category": "tajwid",
+    "topic": "Lam syamsiyyah",
+    "aliases": [
+      "lam syamsiyyah",
+      "al syamsiah",
+      "الشمسية",
+      "طب ثم صل",
+      "lam matahari"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "26–28",
+    "arabic_text": "ثَانِيهِمَا إِدْغَامُهَا فِي أَرْبَعٍ\nوَعَشْرَةٍ أَيْضًا وَرَمْزَهَا فَعِ\nطِبْ ثُمَّ صِلْ رُحْمًا تَفُزْ ضِفْ ذَا نِعَمْ\nدَعْ سُوءَ ظَنٍّ زُرْ شَرِيفًا لِلْكَرَمْ",
+    "meaning_ms": "Lam syamsiyyah diidghamkan apabila bertemu salah satu daripada empat belas hurufnya; huruf awal setiap kata dalam bait ini ialah petunjuknya.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mad-arid",
+    "category": "tajwid",
+    "topic": "Mad ‘arid lissukun",
+    "aliases": [
+      "arid lissukun",
+      "mad arid",
+      "عارض للسكون",
+      "waqaf mad"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "45",
+    "arabic_text": "وَمِثْلُ ذَا إِنْ عَرَضَ السُّكُونُ\nوَقْفًا كَتَعْلَمُونَ نَسْتَعِينُ",
+    "meaning_ms": "Mad ‘arid lissukun berlaku kerana sukun yang timbul ketika waqaf; contohnya 'تعلمون' dan 'نستعين'.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mad-badal",
+    "category": "tajwid",
+    "topic": "Mad badal",
+    "aliases": [
+      "mad badal",
+      "بدل",
+      "آمنوا"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "46",
+    "arabic_text": "أَوْ قُدِّمَ الْهَمْزُ عَلَى الْمَدِّ وَذَا\nبَدَلْ كَآمَنُوا وَإِيمَانًا خُذَا",
+    "meaning_ms": "Mad badal berlaku apabila hamzah mendahului huruf mad seperti dalam 'آمنوا' dan 'إيمانًا'.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mad-fari",
+    "category": "tajwid",
+    "topic": "Mad far‘i",
+    "aliases": [
+      "mad fari",
+      "mad far'i",
+      "المد الفرعي",
+      "hamzah sukun"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "38",
+    "arabic_text": "وَالْآخَرُ الْفَرْعِيُّ مَوْقُوفٌ عَلَى\nسَبَبٍ كَهَمْزٍ أَوْ سُكُونٍ مُسْجَلَا",
+    "meaning_ms": "Mad far‘i bergantung pada sebab seperti hamzah atau sukun.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mad-lazim",
+    "category": "tajwid",
+    "topic": "Mad lazim",
+    "aliases": [
+      "mad lazim",
+      "مد لازم",
+      "sukun asli"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "47",
+    "arabic_text": "وَلَازِمٌ إِنِ السُّكُونُ أُصِّلَا\nوَصْلًا وَوَقْفًا بَعْدَ مَدٍّ طُوِّلَا",
+    "meaning_ms": "Mad lazim berlaku apabila huruf mad diikuti sukun asli yang kekal ketika wasal dan waqaf.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mad-lazim-empat",
+    "category": "tajwid",
+    "topic": "Empat jenis mad lazim",
+    "aliases": [
+      "mad lazim kalimi",
+      "mad lazim harfi",
+      "muthaqqal",
+      "mukhaffaf",
+      "أقسام لازم"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "48–49",
+    "arabic_text": "أَقْسَامُ لَازِمٍ لَدَيْهِمْ أَرْبَعَةْ\nوَتِلْكَ كِلْمِيٌّ وَحَرْفِيٌّ مَعَهْ\nكِلَاهُمَا مُخَفَّفٌ مُثَقَّلُ\nفَهَذِهِ أَرْبَعَةٌ تُفَصَّلُ",
+    "meaning_ms": "Mad lazim ada empat bahagian: kalimi muthaqqal, kalimi mukhaffaf, harfi muthaqqal dan harfi mukhaffaf.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mad-munfasil",
+    "category": "tajwid",
+    "topic": "Mad jaiz munfasil",
+    "aliases": [
+      "jaiz munfasil",
+      "mad munfasil",
+      "جائز منفصل",
+      "hamzah dua perkataan"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "44",
+    "arabic_text": "وَجَائِزٌ مَدٌّ وَقَصْرٌ إِنْ فُصِلْ\nكُلٌّ بِكِلْمَةٍ وَهَذَا الْمُنْفَصِلْ",
+    "meaning_ms": "Mad jaiz munfasil berlaku apabila huruf mad berada pada akhir suatu perkataan dan hamzah pada awal perkataan berikutnya.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mad-muttasil",
+    "category": "tajwid",
+    "topic": "Mad wajib muttasil",
+    "aliases": [
+      "wajib muttasil",
+      "mad muttasil",
+      "واجب متصل",
+      "hamzah satu perkataan"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "43",
+    "arabic_text": "فَوَاجِبٌ إِنْ جَاءَ هَمْزٌ بَعْدَ مَدْ\nفِي كِلْمَةٍ وَذَا بِمُتَّصِلٍ يُعَدْ",
+    "meaning_ms": "Mad wajib muttasil berlaku apabila hamzah datang selepas huruf mad dalam perkataan yang sama.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mad-tabi",
+    "category": "tajwid",
+    "topic": "Mad asli (tabi‘i)",
+    "aliases": [
+      "mad asli",
+      "mad tabii",
+      "mad tabi'i",
+      "المد الطبيعي",
+      "2 harakat"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "35–37",
+    "arabic_text": "وَالْمَدُّ أَصْلِيٌّ وَفَرْعِيٌّ لَهُ\nوَسَمِّ أَوَّلًا طَبِيعِيًّا وَهُوَ\nمَا لَا تَوَقُّفٌ لَهُ عَلَى سَبَبْ\nوَلَا بِدُونِهِ الْحُرُوفُ تُجْتَلَبْ",
+    "meaning_ms": "Mad dibahagi kepada asli dan far‘i. Mad asli atau tabi‘i tidak bergantung pada sebab hamzah atau sukun.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-melatih-bacaan",
+    "category": "tajwid",
+    "topic": "Tajwid tanpa berlebih-lebihan",
+    "aliases": [
+      "latihan",
+      "takalluf",
+      "تعسف",
+      "tanpa memaksa"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "31–33",
+    "arabic_text": "وَرَدُّ كُلِّ وَاحِدٍ لِأَصْلِهِ\nوَاللَّفْظُ فِي نَظِيرِهِ كَمِثْلِهِ\nمُكَمَّلًا مِنْ غَيْرِ مَا تَكَلُّفِ\nبِاللُّطْفِ فِي النُّطْقِ بِلَا تَعَسُّفِ",
+    "meaning_ms": "Kembalikan setiap huruf kepada asalnya, samakan sebutan huruf yang sejenis, dan sempurnakan bacaan secara lembut tanpa dibuat-buat.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mim-tiga",
+    "category": "tajwid",
+    "topic": "Tiga hukum mim sakinah",
+    "aliases": [
+      "hukum mim mati",
+      "mim sakinah",
+      "أحكام الميم"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "19",
+    "arabic_text": "أَحْكَامُهَا ثَلَاثَةٌ لِمَنْ ضَبَطْ\nإِخْفَاءٌ ادْغَامٌ وَإِظْهَارٌ فَقَطْ",
+    "meaning_ms": "Mim sukun mempunyai tiga hukum: ikhfa, idgham dan izhar.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mutajanisain",
+    "category": "tajwid",
+    "topic": "Mutajanisain",
+    "aliases": [
+      "mutajanisain",
+      "متجانسين",
+      "sama makhraj"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "32–33 (petikan)",
+    "arabic_text": "أَوْ يَكُونَا اتَّفَقَا\nفِي مَخْرَجٍ دُونَ الصِّفَاتِ حُقِّقَا\nبِالْمُتَجَانِسَيْنِ",
+    "meaning_ms": "Dua huruf yang sama makhraj tetapi berbeza sifatnya dinamakan mutajanisain.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mutamathilain",
+    "category": "tajwid",
+    "topic": "Mutamathilain",
+    "aliases": [
+      "mutamathilain",
+      "متماثلين",
+      "dua huruf sama"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "30",
+    "arabic_text": "إِنْ فِي الصِّفَاتِ وَالْمَخَارِجِ اتَّفَقْ\nحَرْفَانِ فَالْمِثْلَانِ فِيهِمَا أَحَقْ",
+    "meaning_ms": "Dua huruf yang sama makhraj dan sifatnya dinamakan mutamathilain.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-mutaqaribain",
+    "category": "tajwid",
+    "topic": "Mutaqaribain",
+    "aliases": [
+      "mutaqaribain",
+      "متقاربين",
+      "makhraj hampir"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "31–32 (petikan)",
+    "arabic_text": "وَإِنْ يَكُونَا مَخْرَجًا تَقَارَبَا\nوَفِي الصِّفَاتِ اخْتَلَفَا يُلَقَّبَا\nمُتَقَارِبَيْنِ",
+    "meaning_ms": "Dua huruf yang berdekatan makhrajnya dan berbeza sifatnya dinamakan mutaqaribain menurut pengelasan yang dijelaskan dalam matan ini.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-nun-empat",
+    "category": "tajwid",
+    "topic": "Empat hukum nun sakinah dan tanwin",
+    "aliases": [
+      "nun sakinah",
+      "nun mati",
+      "tanwin",
+      "empat hukum nun",
+      "تنوين"
+    ],
+    "source_title": "تحفة الأطفال",
+    "source_author": "الإمام سليمان الجمزوري",
+    "source_verse": "6",
+    "arabic_text": "لِلنُّونِ إِنْ تَسْكُنْ وَلِلتَّنْوِينِ\nأَرْبَعُ أَحْكَامٍ فَخُذْ تَبْيِينِي",
+    "meaning_ms": "Nun sukun dan tanwin mempunyai empat hukum bacaan: izhar, idgham, iqlab dan ikhfa.",
+    "source_url": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-nun-mim-musya",
+    "category": "tajwid",
+    "topic": "Ghunnah pada nun dan mim bersabdu",
+    "aliases": [
+      "ghunnah musyaddadah",
+      "nun sabdu",
+      "mim sabdu",
+      "نّ",
+      "مّ"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "62 (petikan)",
+    "arabic_text": "وَأَظْهِرِ الْغُنَّةَ مِنْ نُونٍ، وَمِنْ\nمِيمٍ؛ إِذَا مَا شُدِّدَا",
+    "meaning_ms": "Nyatakan dengung pada nun dan mim apabila kedua-duanya bersabdu.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-ra-tarqiq",
+    "category": "tajwid",
+    "topic": "Ra nipis (tarqiq)",
+    "aliases": [
+      "ra nipis",
+      "tarqiq ra",
+      "ترقيق الراء",
+      "ر",
+      "ra kasrah"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "41–42",
+    "arabic_text": "وَرَقِّقِ الرَّاءَ إِذَا مَا كُسِرَتْ\nكَذَاكَ بَعْدَ الْكَسْرِ حَيْثُ سَكَنَتْ\nإِنْ لَمْ تَكُنْ مِنْ قَبْلِ حَرْفِ اسْتِعْلَا\nأَوْ كَانَتِ الْكَسْرَةُ لَيْسَتْ أَصْلَا",
+    "meaning_ms": "Nipiskan ra apabila berbaris kasrah; begitu juga ra sukun selepas kasrah dengan syarat-syarat yang disebut dalam sambungan bait.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-tafkhim",
+    "category": "tajwid",
+    "topic": "Tafkhim huruf isti‘la’",
+    "aliases": [
+      "tafkhim",
+      "tebal",
+      "huruf isti'la",
+      "استعلاء"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "45",
+    "arabic_text": "وَحَرْفَ الِاسْتِعْلَاءِ فَخِّمْ، وَاخْصُصَا\nلِإِطْبَاقَ أَقْوَى؛ نَحْوُ: «قَالَ» وَ«الْعَصَا»",
+    "meaning_ms": "Tebalkan huruf isti‘la’; huruf itbaq mempunyai kekuatan penebalan yang lebih khusus.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  },
+  {
+    "slug": "tajwid-waqaf",
+    "category": "tajwid",
+    "topic": "Waqaf dan ibtida’",
+    "aliases": [
+      "waqaf",
+      "wakaf",
+      "ibtida",
+      "وقف",
+      "tam",
+      "kafi",
+      "hasan"
+    ],
+    "source_title": "المقدمة الجزرية",
+    "source_author": "الإمام ابن الجزري",
+    "source_verse": "73–74",
+    "arabic_text": "وَبَعْدَ تَجْوِيدِكَ لِلْحُرُوفِ\nلَا بُدَّ مِنْ مَعْرِفَةِ الْوُقُوفِ\nوَالِابْتِدَاءِ، وَهْيَ تُقْسَمُ إِذَنْ\nثَلَاثَةً: تَامٌّ، وَكَافٍ، وَحَسَنْ",
+    "meaning_ms": "Selepas memperelok sebutan huruf, seseorang perlu mengetahui ilmu waqaf dan ibtida’. Pembahagian yang disebut ialah tam, kafi dan hasan.",
+    "source_url": "https://surahquran.com/Tajweed/aljazariah.html",
+    "verification_status": "reviewed"
+  }
+]

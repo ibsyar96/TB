@@ -64,15 +64,18 @@ test('the current menu and explicit dalil command remain available',async()=>{
  const dalil=await ask('/dalil ikhfa');assert.match(dalil.calls[0].payload.text,/📜 MATAN ARAB/);
  const source=await ask('/sumber');assert.match(source.calls[0].payload.text,/Ahmad Annuri/);
 });
-test('book record count remains available when matan database is down',async()=>{
+test('reviewed matan fallback and book count remain available when database is down',async()=>{
  databaseUnavailable=true;
  try{
   const category=await ask('/kategori');
   assert.equal(category.res.code,200);
   assert.match(category.calls[0].payload.text,/97 rekod berperingkat/);
-  assert.match(category.calls[0].payload.text,/sementara tidak dapat disemak/);
+  assert.match(category.calls[0].payload.text,/salinan bersumber/);
   const book=await ask('nun mati jumpa ب');
   assert.equal(book.res.body.record_id,'annuri-p234-0080');
+  const dalil=await ask('/dalil ikhfa');
+  assert.match(dalil.calls[0].payload.text,/📜 MATAN ARAB/);
+  assert.match(dalil.calls[0].payload.text,/Salinan matan bersumber/);
  }finally{databaseUnavailable=false;}
 });
 test('every checked fact and alternative spelling resolves to its own record',()=>{

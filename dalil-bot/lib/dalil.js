@@ -1,3 +1,4 @@
+import {readFile} from 'node:fs/promises';
 
 export function normalize(x) {
  return String(x||'').normalize('NFKD').replace(/\p{M}/gu,'').replace(/ـ/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/[^\p{L}\p{N}]+/gu,' ').toLowerCase().trim().replace(/\s+/g,' ');
@@ -28,14 +29,22 @@ export function formatDalil(e){
  return '📖 '+e.topic+'\n\n📜 MATAN ARAB\n'+e.arabic_text+'\n\n🇲🇾 MAKSUD\n'+e.meaning_ms
   +'\n\n📚 KITAB: '+e.source_title+'\n✍️ PENGARANG: '+e.source_author
   +'\n🔖 BAIT: '+e.source_verse+'\n🔗 SUMBER TEKS: '+e.source_url
-  +'\n\nNota: Ini matan ulama tajwid, bukan hadis.';
+  +'\n\nNota: Ini matan ulama tajwid, bukan hadis.'
+  +(e.data_status==='salinan_tersimpan'?'\nData: Salinan matan bersumber dalam projek; pangkalan utama sementara tidak dapat dicapai.':'');
 }
 export async function loadDalil(){
  const url=process.env.SUPABASE_URL,key=process.env.SUPABASE_PUBLISHABLE_KEY;
- if(!url||!key)throw Error('SUPABASE_ENV_MISSING');
- const response=await fetch(url.replace(/\/$/,'')+'/rest/v1/dalil_tajwid_entries?select=slug,category,topic,aliases,source_title,source_author,source_verse,arabic_text,meaning_ms,source_url,verification_status&verification_status=eq.reviewed&limit=1000',
- {headers:{apikey:key,Accept:'application/json'},signal:AbortSignal.timeout(6000),cache:'no-store'});
- if(!response.ok)throw Error('SUPABASE_STATUS_'+response.status);
- const result=await response.json();if(!Array.isArray(result))throw Error('INVALID_DATABASE_RESPONSE');
- return result;
+ try{
+  if(!url||!key)throw Error('SUPABASE_ENV_MISSING');
+  const response=await fetch(url.replace(/\/$/,'')+'/rest/v1/dalil_tajwid_entries?select=slug,category,topic,aliases,source_title,source_author,source_verse,arabic_text,meaning_ms,source_url,verification_status&verification_status=eq.reviewed&limit=1000',
+  {headers:{apikey:key,Accept:'application/json'},signal:AbortSignal.timeout(6000),cache:'no-store'});
+  if(!response.ok)throw Error('SUPABASE_STATUS_'+response.status);
+  const result=await response.json();if(!Array.isArray(result))throw Error('INVALID_DATABASE_RESPONSE');
+  return result;
+ }catch(error){
+  console.error('EZTAJWID_MATAN_PRIMARY_UNAVAILABLE',error.message);
+  const saved=JSON.parse(await readFile(new URL('../data/matan-fallback.json',import.meta.url),'utf8'));
+  if(!Array.isArray(saved)||saved.length!==51||saved.some(row=>row.verification_status!=='reviewed'||!row.source_title||!row.arabic_text))throw Error('MATAN_FALLBACK_INVALID');
+  return saved.map(row=>({...row,data_status:'salinan_tersimpan'}));
+ }
 }
