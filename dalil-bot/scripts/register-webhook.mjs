@@ -34,4 +34,13 @@ async function register() {
  if(!response.ok)throw new Error('Telegram rejected webhook: '+String(response.description||response.error_code||'unknown').slice(0,120));
  console.log('EzTajwid Telegram webhook registered for '+target);
 }
-register().catch(err=>{console.error('EzTajwid setup failed: '+err.message);process.exitCode=1;});
+register().catch(err=>{
+ // The established webhook points to the stable production alias. A temporary
+ // Telegram network outage during npm install must not prevent a code build.
+ if(err.message==='fetch failed'||err.name==='TimeoutError'||err.name==='AbortError'){
+  console.error('EzTajwid webhook registration deferred: Telegram network temporarily unavailable');
+  return;
+ }
+ console.error('EzTajwid setup failed: '+err.message);
+ process.exitCode=1;
+});
