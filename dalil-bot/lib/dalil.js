@@ -19,10 +19,10 @@ export function findEntries(entries,query,limit=3){
   for(const t of terms){
    if(names.includes(t)||title.split(' ').includes(t))score+=22;
    else if(t.length>2&&fields.some(s=>s.includes(t)))score+=12;
-   else if(t.length>2&&(normalize(e.arabic_text).includes(t)||normalize(e.meaning_ms).includes(t)))score+=2;
   }
+  if(terms.length===1&&!names.includes(terms[0])&&!title.split(' ').includes(terms[0]))score=0;
   return {e,score};
- }).filter(x=>x.score>0).sort((a,b)=>b.score-a.score||a.e.topic.localeCompare(b.e.topic,'ms'))
+ }).filter(x=>x.score>=(terms.length?20:1)).sort((a,b)=>b.score-a.score||a.e.topic.localeCompare(b.e.topic,'ms'))
  .slice(0,Math.max(1,Math.min(6,limit))).map(x=>x.e);
 }
 export function formatDalil(e){

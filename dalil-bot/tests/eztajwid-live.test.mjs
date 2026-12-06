@@ -76,6 +76,7 @@ test('reviewed matan fallback and book count remain available when database is d
   const dalil=await ask('/dalil ikhfa');
   assert.match(dalil.calls[0].payload.text,/📜 MATAN ARAB/);
   assert.match(dalil.calls[0].payload.text,/Salinan matan bersumber/);
+  assert.doesNotMatch(dalil.calls.map(call=>call.payload.text).join('\n'),/📖 Iqlab/);
  }finally{databaseUnavailable=false;}
 });
 test('every checked fact and alternative spelling resolves to its own record',()=>{
