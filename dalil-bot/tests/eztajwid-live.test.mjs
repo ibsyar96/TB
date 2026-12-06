@@ -56,9 +56,38 @@ test('other letter and another chapter answer with their verified available cont
 test('the current menu and explicit dalil command remain available',async()=>{
  const start=await ask('/start');assert.equal(start.res.code,200);
  assert.match(start.calls[0].payload.text,/\/start \/bantuan \/kategori \/sumber/);
- const category=await ask('/kategori');assert.match(category.calls[0].payload.text,/Tajwid: 1/);
+ const category=await ask('/kategori');assert.match(category.calls[0].payload.text,/Matan tajwid: 1/);
  const dalil=await ask('/dalil ikhfa');assert.match(dalil.calls[0].payload.text,/📜 MATAN ARAB/);
  const source=await ask('/sumber');assert.match(source.calls[0].payload.text,/Ahmad Annuri/);
+});
+test('every checked fact and alternative spelling resolves to its own record',()=>{
+ let checked=0;
+ for(const fact of corpus.facts){
+  for(const q of [fact.topik,...fact.kata_carian_alternatif]){
+   assert.equal(answerKnowledge(corpus,q).record_id,fact.id,`Carian gagal: ${q}`);
+   checked++;
+  }
+ }
+ assert.equal(corpus.facts.length,95);
+ assert.ok(checked>=375);
+});
+test('situational questions, unclear question, and unrelated question',async()=>{
+ for(const [q,id] of [['nun mati jumpa ب','annuri-p234-0080'],['nun sakinah bertemu ba','annuri-p234-0080'],['mim mati jumpa ب','annuri-p244-0082'],['nun mati jumpa ت','annuri-p235-0081']]){
+  const {res,calls}=await ask(q);assert.equal(res.body.record_id,id,q);
+  assert.match(calls[0].payload.text,/Dr\. H\. Ahmad Annuri/);
+ }
+ const unclear=await ask('nun mati jumpa apa?');assert.match(unclear.calls[0].payload.text,/Huruf apa/);
+ assert.equal(unclear.res.body.record_id,null);
+ const unrelated=await ask('siapa presiden Malaysia?');assert.match(unrelated.calls[0].payload.text,/belum ada rekod/);
+});
+test('every chapter has a checked fact and a reader-friendly question',()=>{
+ const questions=['apa itu al-Quran','apa itu tahsin','apa itu tajwid','tempo bacaan','istiazah','makhraj Jim','sifat huruf','iqlab','mim mati jumpa ب','mim tasydid','idgham','lam takrif','apa itu mad','huruf tebal','waqaf','qalqalah','sujud tilawah','hamzah washal','riwayat hafsh','dhabt'];
+ for(let n=1;n<=20;n++){
+  assert.ok(corpus.facts.some(f=>f.rujukan_kitab.bab.startsWith(`Bab ${n}:`)),`Bab ${n} tiada rekod`);
+  const result=answerKnowledge(corpus,questions[n-1]);
+  assert.ok(result.found,`Bab ${n}: ${questions[n-1]}`);
+  assert.ok(result.reference?.muka_surat_cetak,`Bab ${n} tiada halaman`);
+ }
 });
 test('all public visual assets are absent and never selected',()=>{
  for(const visual of corpus.visuals.values()){
