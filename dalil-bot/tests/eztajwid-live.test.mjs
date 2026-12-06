@@ -16,13 +16,17 @@ const entries=[{
  source_author:'الجمزوري',source_verse:'16',source_url:'https://example.invalid/source'
 }];
 const calls=[];
+let databaseUnavailable=false;
 globalThis.fetch=async (url,options={})=>{
  const u=String(url);
  if(u.startsWith('https://api.telegram.org/bot')){
   calls.push({method:u.split('/').at(-1),payload:JSON.parse(options.body)});
   return {ok:true,status:200,json:async()=>({ok:true})};
  }
- if(u.startsWith('https://example.invalid/rest/v1/'))return {ok:true,status:200,json:async()=>entries};
+ if(u.startsWith('https://example.invalid/rest/v1/')){
+  if(databaseUnavailable)throw Error('fetch failed');
+  return {ok:true,status:200,json:async()=>entries};
+ }
  throw Error('Unexpected network call');
 };
 async function ask(text){
@@ -59,6 +63,17 @@ test('the current menu and explicit dalil command remain available',async()=>{
  const category=await ask('/kategori');assert.match(category.calls[0].payload.text,/Matan tajwid: 1/);
  const dalil=await ask('/dalil ikhfa');assert.match(dalil.calls[0].payload.text,/📜 MATAN ARAB/);
  const source=await ask('/sumber');assert.match(source.calls[0].payload.text,/Ahmad Annuri/);
+});
+test('book record count remains available when matan database is down',async()=>{
+ databaseUnavailable=true;
+ try{
+  const category=await ask('/kategori');
+  assert.equal(category.res.code,200);
+  assert.match(category.calls[0].payload.text,/97 rekod berperingkat/);
+  assert.match(category.calls[0].payload.text,/sementara tidak dapat disemak/);
+  const book=await ask('nun mati jumpa ب');
+  assert.equal(book.res.body.record_id,'annuri-p234-0080');
+ }finally{databaseUnavailable=false;}
 });
 test('every checked fact and alternative spelling resolves to its own record',()=>{
  let checked=0;

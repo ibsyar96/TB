@@ -36,7 +36,17 @@ export default async function handler(req,res){
      return res.status(200).json({ok:true,record_id:null});
     }
    }
-   const entries=await loadDalil();
+   let entries=[];
+   try{entries=await loadDalil();}
+   catch(databaseError){
+    console.error('EZTAJWID_MATAN_DATABASE_ERROR',JSON.stringify({message:databaseError.message,command:cmd,update_id:req.body?.update_id||null}));
+    if(cmd==='/kategori'){
+     const book=(await loadKnowledge()).facts;
+     await send(token,chat,'📚 REKOD TERSEDIA\n\nKitab Ahmad Annuri: '+book.length+' rekod berperingkat (belum meliputi semua halaman)\nMatan tajwid, makhraj dan sifat: sementara tidak dapat disemak. Cuba lagi sebentar nanti.');
+     return res.status(200).json({ok:true,book_records:book.length,matan_unavailable:true});
+    }
+    throw databaseError;
+   }
    if(cmd==='/kategori'){
     const n={tajwid:0,makhraj:0,sifat:0};for(const e of entries){if(e.category in n)n[e.category]++;}
     const book=(await loadKnowledge()).facts;
